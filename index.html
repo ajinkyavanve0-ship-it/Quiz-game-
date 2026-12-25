@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz Game</title>
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #f2f2f2;
+    }
+    .box {
+      background-color: white;
+      width: 350px;
+      margin: 40px auto;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h2>Simple Quiz Game</h2>
+
+    <p>1. What does HTML stand for?</p>
+    <input type="radio" name="q1" id="a1"> Hyper Text Markup Language <br>
+    <input type="radio" name="q1"> High Text Machine Language <br>
+    <input type="radio" name="q1"> Home Tool Markup Language <br>
+
+    <p>2. Which tag is used for a link?</p>
+    <input type="radio" name="q2"> &lt;p&gt; <br>
+    <input type="radio" name="q2" id="a2"> &lt;a&gt; <br>
+    <input type="radio" name="q2"> &lt;h1&gt; <br>
+
+    <p>3. Which language styles a webpage?</p>
+    <input type="radio" name="q3"> HTML <br>
+    <input type="radio" name="q3"> C++ <br>
+    <input type="radio" name="q3" id="a3"> CSS <br>
+
+    <br>
+    <button onclick="check()">Submit</button>
+    <h3 id="score"></h3>
+  </div>
+
+  <script>
+    function check() {
+      var s = 0;
+      if (document.getElementById("a1").checked) { s = s + 1; }
+      if (document.getElementById("a2").checked) { s = s + 1; }
+      if (document.getElementById("a3").checked) { s = s + 1; }
+      document.getElementById("score").innerHTML = "Your Score: " + s + " / 3";
+    }
+  </script>
+
+</body>
+</html>
